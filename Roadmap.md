@@ -7,3 +7,5 @@ There are many things we already know that we would like to improve, including:
 
 - Splitting the models and controllers directory out to a separate repo.
 - Improve the softbody modeling so that strings interact with the environment correctly.
+- Give motors inertia so they can be dynamically simulated
+- Additional documentation
