@@ -19,7 +19,7 @@ To subscribe to this list, send an empty email message with the subject 'subscri
 
 ntrtusers-request [at] lists [dot] nasa [dot] gov
 
-or visit the list subscription page.
+or visit the [List Subscription Page](https://lists.nasa.gov/mailman/listinfo/ntrtusers)
 
 To contact the lead developers and project manager directly, send mail to:
 
