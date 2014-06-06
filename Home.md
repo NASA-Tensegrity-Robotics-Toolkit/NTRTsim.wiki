@@ -8,3 +8,19 @@ The NTRT Simulator is a tensegrity-specific simulator built to run ontop of the 
 
 
 Stable releases of the software modules of NTRT will be provided at: <a href="http://ti.arc.nasa.gov/tech/asr/intelligent-robotics/tensegrity/ntrt/"> The official NTRT webpage</a>.
+
+**Mailing List**
+
+All bugs, feature requests, and general discussion regarding NTRT should be sent to the NTRT user mailing list:
+
+ntrtusers [at] lists [dot] nasa [dot] gov
+
+To subscribe to this list, send an empty email message with the subject 'subscribe' (without the quotes) to
+
+ntrtusers-request [at] lists [dot] nasa [dot] gov
+
+or visit the list subscription page.
+
+To contact the lead developers and project manager directly, send mail to:
+
+ntrtusers-owner [at] lists [dot] nasa [dot] gov
