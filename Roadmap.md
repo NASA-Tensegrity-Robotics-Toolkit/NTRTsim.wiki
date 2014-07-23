@@ -10,4 +10,6 @@ There are many things we already know that we would like to improve, including:
 - Give motors inertia so they can be dynamically simulated (integrate w/ Gazebo?)
 - proper data logging utility
 - xml, or similar, declaration of new structures (useful for Machine Learning over structures).
+- unit test framework (gtest?)
+- integration test framework
 - Additional documentation
