@@ -9,8 +9,10 @@ The NTRT Simulator is a tensegrity-specific simulator built to run ontop of the 
 
 Stable releases of the software modules of NTRT will be provided at: <a href="http://ti.arc.nasa.gov/tech/asr/intelligent-robotics/tensegrity/ntrt/"> The official NTRT webpage</a>.
 
-And Doxygen documents for the first stable release can be found here:
-<b><a href="http://www.magicalrobot.org/NTRT/Docs/NTRTv1.0.0-beta/html/index.html">Doxygen Documentation</a></b>
+And Doxygen documents for the current head of the repo, which is autobuilt by our continuous integration server can be found here:
+<b><a href="http://ntrt.perryb.ca/doxygen/">Doxygen Documentation</a></b>
+
+And yes, we have a [Continuous Integration server, based on BuildBot](http://ntrt.perryb.ca/bb/), which will build and test the code on every commit.  Developers should use this to verify that new code is stable.
 
 **Mailing List**
 
