@@ -7,7 +7,7 @@ NTRT is an evolving collection of loosely connected open-source modules designed
 The NTRT Simulator is a tensegrity-specific simulator built to run ontop of the Bullet Physics Engine, version 2.82.  The NTRTsim includes a set of builder tools for specifying rods and strings as a set of points in Cartesian coordinates.  Structures built out of these rods and strings can be specified as a tree of substructures, and can be rotated and moved, which greatly simplifies the task of creating new tensegrity structures.  The NTRTsim also includes libraries for controllers such as Central Pattern Generators and a machine learning framework, which allows users to specify their own learning algorithms.  For strings, instead of the default Bullet softbodies, which are not physically accurate, we used a two point linear string model using Hooke's law forces with a linear damping term.  Finally, terrains can be created, and the performance of the controller can be tested as the tensegrity robot moves through the simulated world.
 
 
-Stable releases of the software modules of NTRT will be provided at: <a href="http://ti.arc.nasa.gov/tech/asr/intelligent-robotics/tensegrity/ntrt/"> The official NTRT webpage</a>.
+Stable releases of the software modules of NTRT will be provided at: <a href="http://ti.arc.nasa.gov/tech/asr/intelligent-robotics/tensegrity/ntrt/"> The official NTRT webpage</a>, and can also be found under the "releases" here on github.
 
 And Doxygen documents for the current head of the repo, which is autobuilt by our continuous integration server can be found here:
 <b><a href="http://ntrt.perryb.ca/doxygen/">Doxygen Documentation</a></b>
